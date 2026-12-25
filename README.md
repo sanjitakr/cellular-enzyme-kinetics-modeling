@@ -2,4 +2,4 @@
 
 The [Report](Report.pdf) file contains the Report written for the Introduction to Biology Course in my Monsoon 2026 semester. 
 
-This [notebook](Code.ipynb) file contains the computational demonstration of a simplified model of an enzyme regulated metabolic pathway. 
+This [notebook](comp_demonstration.ipynb) file contains the computational demonstration of a simplified model of an enzyme regulated metabolic pathway. 
